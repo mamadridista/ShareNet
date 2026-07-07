@@ -1,0 +1,6 @@
+*.o
+server
+client
+.vscode/
+.idea/
+*.log
